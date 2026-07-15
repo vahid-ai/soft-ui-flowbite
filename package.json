@@ -52,7 +52,7 @@
     "@popperjs/core": "2.10.2",
     "apexcharts": "3.29.0",
     "flowbite": "1.4.1",
-    "prismjs": "1.25.0",
+    "prismjs": "1.30.0",
     "sortablejs": "1.14.0",
     "svgmap": "2.7.1"
   }
